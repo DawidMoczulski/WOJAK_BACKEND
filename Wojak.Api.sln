@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wojak.Api", "Wojak.Api\Wojak.Api.csproj", "{1E45BA3B-2832-474E-8720-DC3555A49CEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wojak.Application", "Wojak.Application\Wojak.Application.csproj", "{CD93EC0E-311D-4E46-B254-6EF1DE59FC5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wojak.Domain", "Wojak.Domain\Wojak.Domain.csproj", "{07AB97F3-674F-4788-9708-EAA1020F1EE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wojak.Infrastructure", "Wojak.Infrastructure\Wojak.Infrastructure.csproj", "{836C87C6-5995-4FC0-B0FC-5ECCC25B0430}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E45BA3B-2832-474E-8720-DC3555A49CEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E45BA3B-2832-474E-8720-DC3555A49CEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E45BA3B-2832-474E-8720-DC3555A49CEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E45BA3B-2832-474E-8720-DC3555A49CEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD93EC0E-311D-4E46-B254-6EF1DE59FC5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD93EC0E-311D-4E46-B254-6EF1DE59FC5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD93EC0E-311D-4E46-B254-6EF1DE59FC5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD93EC0E-311D-4E46-B254-6EF1DE59FC5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07AB97F3-674F-4788-9708-EAA1020F1EE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07AB97F3-674F-4788-9708-EAA1020F1EE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07AB97F3-674F-4788-9708-EAA1020F1EE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07AB97F3-674F-4788-9708-EAA1020F1EE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{836C87C6-5995-4FC0-B0FC-5ECCC25B0430}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{836C87C6-5995-4FC0-B0FC-5ECCC25B0430}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{836C87C6-5995-4FC0-B0FC-5ECCC25B0430}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{836C87C6-5995-4FC0-B0FC-5ECCC25B0430}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7522E8F6-CBAD-4B66-850D-27DD51884CC3}
+	EndGlobalSection
+EndGlobal

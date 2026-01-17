@@ -1,0 +1,9 @@
+.vs
+Wojak.Api/obj
+Wojak.Api/bin
+Wojak.Application/bin
+Wojak.Application/obj
+Wojak.Infrastructure/bin
+Wojak.Infrastructure/obj
+Wojak.Domain/bin
+Wojak.Domain/obj
